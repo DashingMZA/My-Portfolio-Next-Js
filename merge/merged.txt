@@ -1077,7 +1077,7 @@ function Contact() {
         <p>Thank you! for visiting.</p>
       </div>
 
-      <div className="py-6 border-t-[0.6px] 
+      <div className="py-6 -[0.6px] 
         <p>
           © 2025 Ansh Rathod. All rights reserved. last updated: Apr 25, 2025
         </p>
@@ -1110,7 +1110,7 @@ export default function Icon(props: any) {
         href={url}
         className=" rounded-full p-2 mr-4 border-[0.6px] transition-all 
         ease-in-out border-slate-400 group
-          hover:bg-blue-100 hover:border-blue-300"
+          hover:bg-blue-100 hover:lue-300"
       >
         <motion.i
           className={
@@ -1172,7 +1172,7 @@ function Model({ project, isOpen }: { project: any; isOpen: boolean }) {
                      `}
             >
               <div
-                className="py-2.5 px-4 w-full  border-b-[0.5px] border-gray-300 font-poppins
+                className="py-2.5 px-4 w-full  -[0.5px] border-gray-300 font-poppins
                font-bold text-xl flex flex-row 
                justify-between items-center "
               >
@@ -1429,7 +1429,7 @@ function NavBar() {
       <Link href={`/`} scroll={true}>
         <a
           className=" cursor-pointer 
-       hover:text-blue-700 mx-3  my-1 font-bold text-xl  hover:border-b-blue-700 hover:border-b 
+       hover:text-blue-700 mx-3  my-1 font-bold text-xl  hover:-blue-700 hover: 
         >
           Ansh&nbsp;Rathod
         </a>
@@ -1451,7 +1451,7 @@ const NavbarItem = (props: any) => {
     <Link href={`${props.href}`} scroll={true}>
       <li
         className="lowercase cursor-pointer 
-       hover:text-blue-700 mx-3  my-1 text-gray-500 hover:border-b-blue-700 hover:border-b"
+       hover:text-blue-700 mx-3  my-1 text-gray-500 hover:-blue-700 hover:"
       >
         {props.name}
       </li>
@@ -1470,7 +1470,7 @@ const NavbarItem = (props: any) => {
     <Link href={`#${props.name.toLowerCase()}`} scroll={true}>
       <li
         className="lowercase cursor-pointer 
-       hover:text-blue-700 mx-3  my-1 text-gray-500 hover:border-b-blue-700 hover:border-b"
+       hover:text-blue-700 mx-3  my-1 text-gray-500 hover:-blue-700 hover:"
       >
         {props.name}
       </li>
@@ -1497,7 +1497,7 @@ function ProjectComponent(props: any) {
     >
       <div
         className={`select-none cursor-pointer items-center 
-       tracking-tighter lowercase    hover:border-blue-600 bg-gray-100 
+       tracking-tighter lowercase    hover:lue-600 bg-gray-100 
        p-2 rounded-lg ${
          project.type == "horizontal" ? "flex flex-row" : "flex flex-col"
        }`}
@@ -1524,7 +1524,7 @@ function ProjectComponent(props: any) {
             <motion.p
               whileHover={{}}
               className="lowercase text-[12px] 
-           text-gray-500 border-b-[1px] border-gray-500 hover:text-black hover:border-black"
+           text-gray-500 -[1px] border-gray-500 hover:text-black hover:lack"
             >
               Read More
             </motion.p>
@@ -2520,7 +2520,7 @@ const Intro = () => (
     <div
       id="home"
       className="box-border  bg-no-repeat 
-      bg-cover  bg-center border-b "
+      bg-cover  bg-center  "
     >
       <div className=" backdrop-blur-3xl bg-white/70  ">
         <div className=" m-auto  flex">
@@ -2535,7 +2535,7 @@ const Intro = () => (
                 <Link href={`/`} scroll={true}>
                   <li
                     className=" cursor-pointer 
-       hover:text-blue-700 mx-3  my-1 font-bold text-xl  hover:border-b-blue-700 hover:border-b"
+       hover:text-blue-700 mx-3  my-1 font-bold text-xl  hover:-blue-700 hover:"
                   >
                     memeloper fr who?
                   </li>
@@ -2771,7 +2771,7 @@ function MemesComponent() {
   }, [selectedTag]);
   const router = useRouter();
   return (
-    <div className="bg-no-repeat border-b bg-fill bg-[url('/bgs1s.png')] bg-cover bg-fixed bg-center">
+    <div className="bg-no-repeat  bg-fill bg-[url('/bgs1s.png')] bg-cover bg-fixed bg-center">
       <div className="backdrop-blur-3xll bg-white/70 pb-24 ">
         <div className=" ">
           <div className="pt-20 px-4 pb-10">
@@ -2812,7 +2812,7 @@ function MemesComponent() {
               </div>
               <div className="w-full">
                 {searchedTags.length > 0 ? (
-                  <div className="flex  px-4 flex-wrap mt-3 border-t pt-3">
+                  <div className="flex  px-4 flex-wrap mt-3  pt-3">
                     {searchedTags.map((tag: string, i: number) => (
                       <div
                         onClick={() => {
@@ -3287,7 +3287,7 @@ function ProjectComponent2(props: any) {
     >
       <div
         className={`select-none cursor-pointer items-center 
-       tracking-tighter lowercase  flex flex-col  hover:border-blue-600 bg-gray-100 
+       tracking-tighter lowercase  flex flex-col  hover:lue-600 bg-gray-100 
        p-2 rounded-lg `}
       >
         <div className="w-full h-[200px] 
@@ -3325,7 +3325,7 @@ function ProjectComponent2(props: any) {
           <div className="px-0.5 pt-2.5 flex flex-row items-center justify-between">
             <p
               className="lowercase text-[12px] 
-           text-gray-500 border-b-[1px] border-gray-500 hover:text-black hover:border-black"
+           text-gray-500 -[1px] border-gray-500 hover:text-black hover:lack"
             >
               Read More
             </p>
@@ -3350,7 +3350,7 @@ function ProjectComponent(props: any) {
     >
       <div
         className={`select-none cursor-pointer items-center 
-       tracking-tighter lowercase  flex flex-row  hover:border-blue-600 bg-gray-100 
+       tracking-tighter lowercase  flex flex-row  hover:lue-600 bg-gray-100 
         rounded-lg px-2`}
       >
         {/* <div className="w-full h-[200px] 
@@ -3388,7 +3388,7 @@ function ProjectComponent(props: any) {
           <div className="px-0.5 pt-2.5 flex flex-row items-center justify-between">
             <p
               className="lowercase text-[12px] 
-           text-gray-500 border-b-[1px] border-gray-500 hover:text-black hover:border-black"
+           text-gray-500 -[1px] border-gray-500 hover:text-black hover:lack"
             >
               Read More
             </p>
@@ -3771,14 +3771,14 @@ const Home: NextPage = () => {
         <Intro />
 
         <About />
-        {/* <div className=" border-t-[0.6px] border-t-slate-200"></div> */}
+        {/* <div className=" -[0.6px] -slate-200"></div> */}
         {/* <div
           className=" pt-14 max-w-[1200px] mx-auto flex flex-col
          items-center px-2"
         >
           <GithubCard data={data} />
         </div> */}
-        {/* <div className="border-t-[1px] border-t-slate-300 "></div> */}
+        {/* <div className="-[1px] -slate-300 "></div> */}
         {/* <Views posts={posts} /> */}
         {/* <div
           className="py-14 max-w-[1200px] mx-auto flex flex-col
@@ -3786,7 +3786,7 @@ const Home: NextPage = () => {
         >
           <MusiveCard />
         </div> */}
-        {/* <div className="border-t-[1px] border-t-slate-300 mt-14"></div> */}
+        {/* <div className="-[1px] -slate-300 mt-14"></div> */}
         <UsefulProducts />
         <AllProjects />
         <Skills />
@@ -3918,7 +3918,7 @@ function Project({ project }: { project: any }) {
 
       <div className="overflow-y-hidden h-screen">
         <div
-          className="py-2.5 px-4 w-screen  border-b-[0.5px] border-gray-300 font-poppins
+          className="py-2.5 px-4 w-screen  -[0.5px] border-gray-300 font-poppins
                font-bold text-xl  "
         >
           <div
@@ -4728,7 +4728,7 @@ function Contact() {
         <p>Thank you! for visiting.</p>
       </div>
 
-      <div className="py-6 border-t-[0.6px] 
+      <div className="py-6 -[0.6px] 
         <p>
           © 2025 Ansh Rathod. All rights reserved. last updated: Apr 25, 2025
         </p>
@@ -4761,7 +4761,7 @@ export default function Icon(props: any) {
         href={url}
         className=" rounded-full p-2 mr-4 border-[0.6px] transition-all 
         ease-in-out border-slate-400 group
-          hover:bg-blue-100 hover:border-blue-300"
+          hover:bg-blue-100 hover:lue-300"
       >
         <motion.i
           className={
@@ -4823,7 +4823,7 @@ function Model({ project, isOpen }: { project: any; isOpen: boolean }) {
                      `}
             >
               <div
-                className="py-2.5 px-4 w-full  border-b-[0.5px] border-gray-300 font-poppins
+                className="py-2.5 px-4 w-full  -[0.5px] border-gray-300 font-poppins
                font-bold text-xl flex flex-row 
                justify-between items-center "
               >
@@ -5080,7 +5080,7 @@ function NavBar() {
       <Link href={`/`} scroll={true}>
         <a
           className=" cursor-pointer 
-       hover:text-blue-700 mx-3  my-1 font-bold text-xl  hover:border-b-blue-700 hover:border-b 
+       hover:text-blue-700 mx-3  my-1 font-bold text-xl  hover:-blue-700 hover: 
         >
           Ansh&nbsp;Rathod
         </a>
@@ -5102,7 +5102,7 @@ const NavbarItem = (props: any) => {
     <Link href={`${props.href}`} scroll={true}>
       <li
         className="lowercase cursor-pointer 
-       hover:text-blue-700 mx-3  my-1 text-gray-500 hover:border-b-blue-700 hover:border-b"
+       hover:text-blue-700 mx-3  my-1 text-gray-500 hover:-blue-700 hover:"
       >
         {props.name}
       </li>
@@ -5121,7 +5121,7 @@ const NavbarItem = (props: any) => {
     <Link href={`#${props.name.toLowerCase()}`} scroll={true}>
       <li
         className="lowercase cursor-pointer 
-       hover:text-blue-700 mx-3  my-1 text-gray-500 hover:border-b-blue-700 hover:border-b"
+       hover:text-blue-700 mx-3  my-1 text-gray-500 hover:-blue-700 hover:"
       >
         {props.name}
       </li>
@@ -5148,7 +5148,7 @@ function ProjectComponent(props: any) {
     >
       <div
         className={`select-none cursor-pointer items-center 
-       tracking-tighter lowercase    hover:border-blue-600 bg-gray-100 
+       tracking-tighter lowercase    hover:lue-600 bg-gray-100 
        p-2 rounded-lg ${
          project.type == "horizontal" ? "flex flex-row" : "flex flex-col"
        }`}
@@ -5175,7 +5175,7 @@ function ProjectComponent(props: any) {
             <motion.p
               whileHover={{}}
               className="lowercase text-[12px] 
-           text-gray-500 border-b-[1px] border-gray-500 hover:text-black hover:border-black"
+           text-gray-500 -[1px] border-gray-500 hover:text-black hover:lack"
             >
               Read More
             </motion.p>
@@ -6171,7 +6171,7 @@ const Intro = () => (
     <div
       id="home"
       className="box-border  bg-no-repeat 
-      bg-cover  bg-center border-b "
+      bg-cover  bg-center  "
     >
       <div className=" backdrop-blur-3xl bg-white/70  ">
         <div className=" m-auto  flex">
@@ -6186,7 +6186,7 @@ const Intro = () => (
                 <Link href={`/`} scroll={true}>
                   <li
                     className=" cursor-pointer 
-       hover:text-blue-700 mx-3  my-1 font-bold text-xl  hover:border-b-blue-700 hover:border-b"
+       hover:text-blue-700 mx-3  my-1 font-bold text-xl  hover:-blue-700 hover:"
                   >
                     memeloper fr who?
                   </li>
@@ -6422,7 +6422,7 @@ function MemesComponent() {
   }, [selectedTag]);
   const router = useRouter();
   return (
-    <div className="bg-no-repeat border-b bg-fill bg-[url('/bgs1s.png')] bg-cover bg-fixed bg-center">
+    <div className="bg-no-repeat  bg-fill bg-[url('/bgs1s.png')] bg-cover bg-fixed bg-center">
       <div className="backdrop-blur-3xll bg-white/70 pb-24 ">
         <div className=" ">
           <div className="pt-20 px-4 pb-10">
@@ -6463,7 +6463,7 @@ function MemesComponent() {
               </div>
               <div className="w-full">
                 {searchedTags.length > 0 ? (
-                  <div className="flex  px-4 flex-wrap mt-3 border-t pt-3">
+                  <div className="flex  px-4 flex-wrap mt-3  pt-3">
                     {searchedTags.map((tag: string, i: number) => (
                       <div
                         onClick={() => {
@@ -6938,7 +6938,7 @@ function ProjectComponent2(props: any) {
     >
       <div
         className={`select-none cursor-pointer items-center 
-       tracking-tighter lowercase  flex flex-col  hover:border-blue-600 bg-gray-100 
+       tracking-tighter lowercase  flex flex-col  hover:lue-600 bg-gray-100 
        p-2 rounded-lg `}
       >
         <div className="w-full h-[200px] 
@@ -6976,7 +6976,7 @@ function ProjectComponent2(props: any) {
           <div className="px-0.5 pt-2.5 flex flex-row items-center justify-between">
             <p
               className="lowercase text-[12px] 
-           text-gray-500 border-b-[1px] border-gray-500 hover:text-black hover:border-black"
+           text-gray-500 -[1px] border-gray-500 hover:text-black hover:lack"
             >
               Read More
             </p>
@@ -7001,7 +7001,7 @@ function ProjectComponent(props: any) {
     >
       <div
         className={`select-none cursor-pointer items-center 
-       tracking-tighter lowercase  flex flex-row  hover:border-blue-600 bg-gray-100 
+       tracking-tighter lowercase  flex flex-row  hover:lue-600 bg-gray-100 
         rounded-lg px-2`}
       >
         {/* <div className="w-full h-[200px] 
@@ -7039,7 +7039,7 @@ function ProjectComponent(props: any) {
           <div className="px-0.5 pt-2.5 flex flex-row items-center justify-between">
             <p
               className="lowercase text-[12px] 
-           text-gray-500 border-b-[1px] border-gray-500 hover:text-black hover:border-black"
+           text-gray-500 -[1px] border-gray-500 hover:text-black hover:lack"
             >
               Read More
             </p>
@@ -8242,14 +8242,14 @@ const Home: NextPage = () => {
         <Intro />
 
         <About />
-        {/* <div className=" border-t-[0.6px] border-t-slate-200"></div> */}
+        {/* <div className=" -[0.6px] -slate-200"></div> */}
         {/* <div
           className=" pt-14 max-w-[1200px] mx-auto flex flex-col
          items-center px-2"
         >
           <GithubCard data={data} />
         </div> */}
-        {/* <div className="border-t-[1px] border-t-slate-300 "></div> */}
+        {/* <div className="-[1px] -slate-300 "></div> */}
         {/* <Views posts={posts} /> */}
         {/* <div
           className="py-14 max-w-[1200px] mx-auto flex flex-col
@@ -8257,7 +8257,7 @@ const Home: NextPage = () => {
         >
           <MusiveCard />
         </div> */}
-        {/* <div className="border-t-[1px] border-t-slate-300 mt-14"></div> */}
+        {/* <div className="-[1px] -slate-300 mt-14"></div> */}
         <UsefulProducts />
         <AllProjects />
         <Skills />
@@ -8389,7 +8389,7 @@ function Project({ project }: { project: any }) {
 
       <div className="overflow-y-hidden h-screen">
         <div
-          className="py-2.5 px-4 w-screen  border-b-[0.5px] border-gray-300 font-poppins
+          className="py-2.5 px-4 w-screen  -[0.5px] border-gray-300 font-poppins
                font-bold text-xl  "
         >
           <div

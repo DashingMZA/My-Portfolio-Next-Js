@@ -2,20 +2,20 @@ import { newProjects, usefulProjects } from "data/projects";
 
 import Image from "next/image";
 import Link from "next/link";
-import { message, smallContainer, textBody, textDes, textH1 } from "pages/_app";
+import { smallContainer, textDes, textH1 } from "pages/_app";
 export default function UsefulProducts() {
   return (
     <div id="projects" className="bg-no-repeat  bg-cover">
-      <div className={`my-10 ${smallContainer} border-t py-10`}>
+      <div className={`my-10 ${smallContainer}  py-10`}>
         <h1 className={`pb-1  text-black ${textH1}`}>
-          useful Products he built
+          Things he built before ai
         </h1>
 
-        <p className={`${textBody} mt-4 `}>
+        {/* <p className={`${textBody} mt-4 `}>
           The actual useful products he built, which{" "}
           <span className="bg-slate-100"> generates revenue</span> for him are
           listed below.
-        </p>
+        </p> */}
         <br />
         <p className={`mt-4 ${textDes}`}>
           click on the card to view some images and information about the app.
@@ -28,7 +28,7 @@ export default function UsefulProducts() {
           ))}
         </div>
       </div>
-      <div className={`${smallContainer} mt-10 py-10 border-b`}>
+      {/* <div className={`${smallContainer} mt-10 py-10 `}>
         <p>Message from him:</p>
         <div className={message}>
           <p>
@@ -40,7 +40,7 @@ export default function UsefulProducts() {
           <p>(probably because of ADHD)</p>
         </div>
       </div>
-      <div className={`mt-20 border-t py-10  ${smallContainer}`}>
+      <div className={`mt-20  py-10  ${smallContainer}`}>
         <h1 className={`${textH1} pb-1 `}>few Good ones after 2022</h1>
 
         <p className="mt-4 text-[18px] text-slate-500   ">
@@ -53,7 +53,7 @@ export default function UsefulProducts() {
           and was spending months on building it then he burned out while
           building it.
         </p>
-      </div>
+      </div> */}
       <div className="max-w-[1000px] mx-auto px-6 mt-10">
         <div className="grid md:grid-cols-3 gap-4 grid-cols-1   ">
           {newProjects.map((project: any, i: number) => (
@@ -76,7 +76,7 @@ function ProjectComponent2(props: any) {
     >
       <div
         className={`select-none cursor-pointer items-center 
-       tracking-tighter lowercase  flex flex-col  hover:border-blue-600 bg-gray-100 
+       tracking-tighter lowercase  flex flex-col  hover:lue-600 bg-gray-100 
        p-2 rounded-lg `}
       >
         <div className="w-full h-[200px]   relative rounded-lg my-2">
@@ -112,7 +112,7 @@ function ProjectComponent2(props: any) {
           <div className="px-0.5 pt-2.5 flex flex-row items-center justify-between">
             <p
               className="lowercase text-[12px] 
-           text-gray-500 border-b-[1px] border-gray-500 hover:text-black hover:border-black"
+           text-gray-500 -[1px] border-gray-500 hover:text-black hover:lack"
             >
               Read More
             </p>
@@ -137,7 +137,7 @@ function ProjectComponent(props: any) {
     >
       <div
         className={`select-none cursor-pointer items-center 
-       tracking-tighter lowercase  flex flex-row  hover:border-blue-600 bg-gray-100 
+       tracking-tighter lowercase  flex flex-row  hover:lue-600 bg-gray-100 
         rounded-lg px-2`}
       >
         {/* <div className="w-full h-[200px]   relative rounded-lg ">
@@ -173,7 +173,7 @@ function ProjectComponent(props: any) {
           <div className="px-0.5 pt-2.5 flex flex-row items-center justify-between">
             <p
               className="lowercase text-[12px] 
-           text-gray-500 border-b-[1px] border-gray-500 hover:text-black hover:border-black"
+           text-gray-500 -[1px] border-gray-500 hover:text-black hover:lack"
             >
               Read More
             </p>

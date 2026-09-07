@@ -192,7 +192,7 @@ export const newProjects: any = [
     description:
       "Attempt of building a graphic design tool better than canva from scratch as solo developer.",
     long_description:
-      "This app was attempt of building a grapich design tool better than canva from scratch. I went very deep into the concepts of flutter and maths to build the features of this app. usually i build apps solo but this time i got friend who helped me with some parts of figuring out maths.<br/><br/> i nearly completed the app like 70% of the feautres but i spent 8 months on this project and tired as hell to finish it. I abandoned the porject in april 2024 because the project was quite ambitious also required so much work to be done to launch in the very competive market among big design tools, then i started building the small app 'keystro' with friend Damy. <br/> <br/> Craftor is first abandon project and it will allways be the best app i ever built, I built this app in public you can check out the journey of building & demo videos on this official twitter account i made for Craftor app [hit the visit button below].",
+      "This app was attempt of building a grapich design tool better than canva from scratch. i did not finish it because i burned out working on it for 8 months. it stopped being fun and it felt like a chore. ",
     url: "https://x.com/craftor_app",
     images: ["Craftor-1.jpeg", "Craftor-2.jpeg", "Craftor-3.jpeg"],
     image: "Craftor-1.jpeg",

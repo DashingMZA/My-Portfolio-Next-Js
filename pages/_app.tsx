@@ -14,8 +14,7 @@ export const spaceMono = localFont({
 
 export const textBody = "text-[18px]    text-slate-500 ";
 
-export const smallContainer =
-  "px-6  max-w-[600px]    mx-auto border-l border-r tracking-tight border-dashed border-slate-400";
+export const smallContainer = "px-6  max-w-[600px]    mx-auto tracking-tight";
 export const textH1 = "text-3xl";
 export const textH2 = "text-xl";
 export const textDes = "text-md leading-relaxed text-slate-400";

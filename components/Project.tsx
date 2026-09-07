@@ -13,7 +13,7 @@ function ProjectComponent(props: any) {
     >
       <div
         className={`select-none cursor-pointer items-center 
-       tracking-tighter lowercase    hover:border-blue-600 bg-gray-100 
+       tracking-tighter lowercase    hover:lue-600 bg-gray-100 
        p-2 rounded-lg ${
          project.type == "horizontal" ? "flex flex-row" : "flex flex-col"
        }`}
@@ -38,7 +38,7 @@ function ProjectComponent(props: any) {
             <motion.p
               whileHover={{}}
               className="lowercase text-[12px] 
-           text-gray-500 border-b-[1px] border-gray-500 hover:text-black hover:border-black"
+           text-gray-500 -[1px] border-gray-500 hover:text-black hover:lack"
             >
               Read More
             </motion.p>

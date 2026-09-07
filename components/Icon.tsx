@@ -1,6 +1,4 @@
-import React from "react";
 import { motion } from "framer-motion";
-import Link from "next/link";
 export default function Icon(props: any) {
   const { classes, url, i } = props;
   return (
@@ -18,7 +16,7 @@ export default function Icon(props: any) {
         href={url}
         className=" rounded-full p-2 mr-4 border-[0.6px] transition-all 
         ease-in-out border-slate-400 group
-          hover:bg-blue-100 hover:border-blue-300"
+          hover:bg-blue-100 hover:lue-300"
       >
         <motion.i
           className={

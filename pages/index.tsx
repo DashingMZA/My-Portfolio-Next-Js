@@ -1,13 +1,8 @@
 import type { NextPage } from "next";
 
-import About from "@/components/About";
 import AllProjects from "@/components/AllProjects";
-import ActivityCalendar from "@/components/calender";
-import ChessStats from "@/components/chess";
 import Contact from "@/components/Contact";
 import Intro from "@/components/intro";
-import MemesIntro from "@/components/memes";
-import Skills from "@/components/Skills";
 import UsefulProducts from "@/components/useful-products";
 import Head from "next/head";
 import { useRouter } from "next/router";
@@ -55,23 +50,13 @@ const Home: NextPage = () => {
       <div>
         <Intro />
 
-        <About />
-
         <UsefulProducts />
         <AllProjects />
-        <Skills />
-        <ActivityCalendar />
-
-        <ChessStats />
-        <MemesIntro />
-        {/* <WhyIBuiltThisWebsite /> */}
         <Contact />
-
-        {/* <MyGallery /> */}
         <Model
           isOpen={!!router.query.slug}
           project={allHisProjects.find(
-            (project: any) => project.name.toLowerCase() == router.query.slug
+            (project: any) => project.name.toLowerCase() == router.query.slug,
           )}
         />
       </div>

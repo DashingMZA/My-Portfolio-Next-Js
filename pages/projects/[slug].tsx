@@ -48,7 +48,7 @@ function Project({ project }: { project: any }) {
 
       <div className="overflow-y-hidden h-screen">
         <div
-          className="py-2.5 px-4 w-screen  border-b-[0.5px] border-gray-300 font-poppins
+          className="py-2.5 px-4 w-screen  -[0.5px] border-gray-300 font-poppins
                font-bold text-xl  "
         >
           <div
@@ -141,7 +141,7 @@ function Project({ project }: { project: any }) {
                       project.name != "Cineast"
                         ? `https://img.shields.io/github/stars/${project.url.replace(
                             "https://github.com/",
-                            ""
+                            "",
                           )}?style=social`
                         : "https://img.shields.io/static/v1?label=Downloads&message=1k&color=%3CCOLOR%3E"
                     }
@@ -186,7 +186,7 @@ function Project({ project }: { project: any }) {
 export async function getServerSideProps(params: GetServerSidePropsContext) {
   try {
     const data = allHisProjects.find(
-      (project: any) => project.name.toLowerCase() == params.query.slug
+      (project: any) => project.name.toLowerCase() == params.query.slug,
     );
     if (!data) {
       return {

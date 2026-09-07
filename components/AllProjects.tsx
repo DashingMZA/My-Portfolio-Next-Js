@@ -1,11 +1,10 @@
 import ProjectComponent from "@/components/Project";
 import { projects } from "data/projects";
-import { smallContainer, textBody, textDes, textH1 } from "pages/_app";
 
 function AllProjects() {
   return (
-    <div>
-      <div className={`mt-20 mb-10 py-10 border-t ${smallContainer} `}>
+    <div className="mt-20 mb-10 py-10">
+      {/* <div className={`mt-20 mb-10 py-10  ${smallContainer} `}>
         <h1 className={`${textH1} pb-1 `}>
           OPEN SOURCE APPS HE BUILT BEFORE 2022
         </h1>
@@ -18,7 +17,7 @@ function AllProjects() {
         <p className={`mt-4 ${textDes}`}>
           click on the card to view some images and information about the app.
         </p>
-      </div>
+      </div> */}
       <div className="max-w-[1000px] m-auto   px-6 ">
         <div className="grid md:grid-cols-2 gap-4 grid-cols-1  ">
           {projects.map((project: any, i: number) => (

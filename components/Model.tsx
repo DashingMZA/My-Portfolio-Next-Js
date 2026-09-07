@@ -28,7 +28,7 @@ function Model({ project, isOpen }: { project: any; isOpen: boolean }) {
                      `}
             >
               <div
-                className="py-2.5 px-4 w-full  border-b-[0.5px] border-gray-300 font-poppins
+                className="py-2.5 px-4 w-full  -[0.5px] border-gray-300 font-poppins
                font-bold text-xl flex flex-row 
                justify-between items-center "
               >
@@ -113,7 +113,7 @@ function Model({ project, isOpen }: { project: any; isOpen: boolean }) {
                             project.url.includes("github")
                               ? `https://img.shields.io/github/stars/${project.url.replace(
                                   "https://github.com/",
-                                  ""
+                                  "",
                                 )}?style=social`
                               : "https://img.shields.io/static/v1?label=Downloads&message=1k&color=%3CCOLOR%3E"
                           }

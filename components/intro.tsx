@@ -4,10 +4,7 @@ import Icon from "../components/Icon";
 
 const Intro = () => (
   <div>
-    <div
-      id="home"
-      className={`${smallContainer} mt-32 border-t border-b py-10`}
-    >
+    <div id="home" className={`${smallContainer} mt-32   py-10`}>
       <div className={` flex flex-col align-center`}>
         <div>
           <motion.div
@@ -27,10 +24,9 @@ const Intro = () => (
               ANSH RATHOD
             </h1>
             <p className={`${textBody} text-slate-500 `}>
-              Who is a full-stack developer, Builds apps for mobile, desktop and
-              web platforms. He stays quite active on X/Twitter shares journey
-              of building apps and other random things, plays chess ♟️ somedays,
-              does cycling 🚴, gym, watches movies, tvshows.
+              Who used to build mobile, desktop and web apps. Now he is learning
+              game development in unreal engine. projects you see on this page
+              were coded using human hands and real brain, before ai took over.
             </p>
           </motion.div>
           <motion.div
@@ -64,12 +60,6 @@ const Intro = () => (
               url="mailto:anshrathod29@gmail.com"
               classes="fa-solid fa-envelope"
               name="Email"
-            />
-            <Icon
-              i={7}
-              url="https://www.instagram.com/anshrathodfr"
-              name="Instagram"
-              classes="fa-brands fa-instagram"
             />
           </motion.div>
         </div>
