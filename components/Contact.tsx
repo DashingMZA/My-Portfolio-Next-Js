@@ -72,8 +72,8 @@ function Contact() {
 
       <div className="py-6  text-center   px-8  max-w-[600px] mx-auto text-[14px] text-slate-500">
         <p>
-          © 2025 Ansh Rathod. All rights reserved.
-          <br /> last updated: Apr 25, 2025
+          ©2026 ansh rathod. All rights reserved.
+          <br /> last updated: sept 7, 2026
         </p>
       </div>
     </div>
